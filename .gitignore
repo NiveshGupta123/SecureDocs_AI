@@ -1,0 +1,13 @@
+# Environments
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Streamlit & Temp
+.streamlit/
+temp/
+*.pdf
+
+# Local MLflow data
+mlruns/
